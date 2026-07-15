@@ -1,0 +1,6 @@
+node_modules/  
+.env
+*.log
+.DS_Store
+
+#ignore node_modules (dependencies) and .env (DB credentials - don't leak)
